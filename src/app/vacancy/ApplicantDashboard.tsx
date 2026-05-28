@@ -591,3 +591,7 @@ export function ApplicantDashboard({ applicantId, onApplicationUpdated }: Applic
   );
 }
 
+function setStats(arg0: { total: number; pending: number; accepted: number; rejected: number; }) {
+  throw new Error('Function not implemented.');
+}
+
