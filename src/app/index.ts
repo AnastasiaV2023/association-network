@@ -1,0 +1,13 @@
+export { FeedPage } from './post/FeedPage';
+export { DirectoryPage } from './alumni/DirectoryPage';
+export { EventsPage } from './events/EventsPage';
+export { MessagesPage } from './chat/MessagesPage';
+export { JobsPage } from './vacancy/JobsPage';
+export { MentorshipPage } from './mentorship/MentorshipPage';
+export { MentorRegistrationPage } from './mentorship/MentorRegistrationPage';
+export { ProfilePage } from './profile/ProfilePage';
+export { LoginPage } from './profile/LoginPage';
+export { PasswordResetPage } from './profile/PasswordResetPage';
+export { NotFoundPage } from './pages/NotFoundPage';
+export { AdminPage } from './admin/AdminPage';
+export { NotificationsPage } from './pages/NotificationsPage';
